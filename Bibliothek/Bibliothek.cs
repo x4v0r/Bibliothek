@@ -47,18 +47,11 @@ public class Bibliothek
 
         foreach (Buch buch in _buecher)
         {
-            if (buch.Titel.Contains(text, StringComparison.OrdinalIgnoreCase))
+            if (buch.Titel.Contains(text, StringComparison.OrdinalIgnoreCase) || buch.Autor.Contains(text, StringComparison.OrdinalIgnoreCase))
             {
                 Suchergebnisse.Add(buch);
-            }
-
-            if (buch.Autor.Contains(text, StringComparison.OrdinalIgnoreCase))
-            {
-                Suchergebnisse.Add(buch);
-   
             }
         }
-        
         return Suchergebnisse;
     }
 
@@ -68,17 +61,13 @@ public class Bibliothek
         {
             if (buch.Titel.Equals(titel, StringComparison.OrdinalIgnoreCase))
             {
-                if (buch.Ausleihen() == true)
-                {
-                    Console.WriteLine($"{buch.Titel} wurde ausgeliehen!");
-                }
-                else
-                {
-                    Console.WriteLine($"{buch.Titel} ist bereits verliehen!");
-                }
+                Console.WriteLine($"{titel} wurde ausgeliehen.");
+                return buch.Ausleihen();
             }
         }
-        return true;
+
+        Console.WriteLine($"{titel} nicht gefunden.");
+        return false;
     }
 
     public void BuchListe()

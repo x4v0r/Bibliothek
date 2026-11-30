@@ -22,6 +22,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RechteckAufgabe", "Rechteck
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lager", "Lager\Lager.csproj", "{88A7075D-B989-40C2-AFA3-9D16D48FCFCF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G04BO01_Fahrkarte", "G04BO01_Fahrkarte\G04BO01_Fahrkarte.csproj", "{F05D2A3C-C14E-48DA-845C-A6AC5B818A80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThermostatAufgabe", "ThermostatAufgabe\ThermostatAufgabe.csproj", "{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -72,5 +76,13 @@ Global
 		{88A7075D-B989-40C2-AFA3-9D16D48FCFCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{88A7075D-B989-40C2-AFA3-9D16D48FCFCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{88A7075D-B989-40C2-AFA3-9D16D48FCFCF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F05D2A3C-C14E-48DA-845C-A6AC5B818A80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F05D2A3C-C14E-48DA-845C-A6AC5B818A80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F05D2A3C-C14E-48DA-845C-A6AC5B818A80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F05D2A3C-C14E-48DA-845C-A6AC5B818A80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

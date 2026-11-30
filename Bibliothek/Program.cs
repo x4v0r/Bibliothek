@@ -19,28 +19,15 @@ class Program
         Console.WriteLine($"Verfügbar: {bibliothek.AnzahlVerfuegbar()} von {bibliothek.Anzahl}");
         
         
-        bibliothek.BuchListe();
-
-        Console.WriteLine("\n ==================================== \n");
-        
-        foreach (var buch in bibliothek.Suche("Herr"))
+        foreach (var buch in bibliothek.Suche("tolkien"))
         {
             Console.WriteLine($"Suchergebnisse: {buch.Beschreibung()}");
         }
+        
         bibliothek.Ausleihen("der herr der ringe");
         bibliothek.Ausleihen("Faust");
-        
-        Console.WriteLine("\n ==================================== \n");
-        
         Console.WriteLine($"Verfügbar: {bibliothek.AnzahlVerfuegbar()} von {bibliothek.Anzahl}");
-        bibliothek.BuchListe();
         
-        Console.WriteLine("\n ==================================== \n");
         
-        buch2.Zureuckgeben();
-        
-        Console.WriteLine("\n ==================================== \n");
-        
-        bibliothek.BuchListe();
     }
 }
