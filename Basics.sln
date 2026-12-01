@@ -26,6 +26,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G04BO01_Fahrkarte", "G04BO0
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThermostatAufgabe", "ThermostatAufgabe\ThermostatAufgabe.csproj", "{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpielfigurAufgabe", "SpielfigurAufgabe\SpielfigurAufgabe.csproj", "{3059F72C-ABCC-48F5-BCB9-E88EDA05C4A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UhrzeitAufgabe", "UhrzeitAufgabe\UhrzeitAufgabe.csproj", "{7600A40D-446C-4F40-B91C-838762BFB84B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WarenkorbAufgabe", "WarenkorbAufgabe\WarenkorbAufgabe.csproj", "{2AEF780E-398E-4F83-956D-2C8941301F67}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -84,5 +90,17 @@ Global
 		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E83ECD5A-6136-4AD3-9EB9-78E3A24BA055}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3059F72C-ABCC-48F5-BCB9-E88EDA05C4A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3059F72C-ABCC-48F5-BCB9-E88EDA05C4A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3059F72C-ABCC-48F5-BCB9-E88EDA05C4A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3059F72C-ABCC-48F5-BCB9-E88EDA05C4A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7600A40D-446C-4F40-B91C-838762BFB84B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7600A40D-446C-4F40-B91C-838762BFB84B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7600A40D-446C-4F40-B91C-838762BFB84B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7600A40D-446C-4F40-B91C-838762BFB84B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AEF780E-398E-4F83-956D-2C8941301F67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AEF780E-398E-4F83-956D-2C8941301F67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AEF780E-398E-4F83-956D-2C8941301F67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AEF780E-398E-4F83-956D-2C8941301F67}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -41,6 +41,7 @@ public class Thermostat
     
     public bool Hoeher()
     {
+        // return Einstellen(Temperatur + Schrittweite); - Alternative Schreibweise - greift auf die Methode Einstellen zu
         if (Temperatur >= Maximum)
         {
             return false;
@@ -51,6 +52,7 @@ public class Thermostat
     
     public bool Tiefer()
     {
+        // return Einstellen(Temperatur - Schrittweite); - Alternative Schreibweise - greift auf die Methode Einstellen zu
         if (Temperatur <= Minimum)
         {
             return false;
