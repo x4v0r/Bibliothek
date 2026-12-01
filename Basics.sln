@@ -32,6 +32,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UhrzeitAufgabe", "UhrzeitAu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WarenkorbAufgabe", "WarenkorbAufgabe\WarenkorbAufgabe.csproj", "{2AEF780E-398E-4F83-956D-2C8941301F67}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FahrzeugAufgabe", "FahrzeugAufgabe\FahrzeugAufgabe.csproj", "{FBD8CF3E-1350-40BB-9D13-8980420437F8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -102,5 +104,9 @@ Global
 		{2AEF780E-398E-4F83-956D-2C8941301F67}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2AEF780E-398E-4F83-956D-2C8941301F67}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2AEF780E-398E-4F83-956D-2C8941301F67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBD8CF3E-1350-40BB-9D13-8980420437F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBD8CF3E-1350-40BB-9D13-8980420437F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBD8CF3E-1350-40BB-9D13-8980420437F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBD8CF3E-1350-40BB-9D13-8980420437F8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
