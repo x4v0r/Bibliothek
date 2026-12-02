@@ -36,6 +36,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FahrzeugAufgabe", "Fahrzeug
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G05_Formen", "G05_Formen\G05_Formen.csproj", "{1C3BBBA4-A61A-404C-A219-F551E1BCD66B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LohnlisteAufgabe", "LohnlisteAufgabe\LohnlisteAufgabe.csproj", "{8E078F76-E581-4A86-A98A-4C1D847B619A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -114,5 +116,9 @@ Global
 		{1C3BBBA4-A61A-404C-A219-F551E1BCD66B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1C3BBBA4-A61A-404C-A219-F551E1BCD66B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1C3BBBA4-A61A-404C-A219-F551E1BCD66B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E078F76-E581-4A86-A98A-4C1D847B619A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E078F76-E581-4A86-A98A-4C1D847B619A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E078F76-E581-4A86-A98A-4C1D847B619A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E078F76-E581-4A86-A98A-4C1D847B619A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

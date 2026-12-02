@@ -9,14 +9,14 @@ class Program
         Lager1.Anlegen(new Artikel("Wasser", 5.0m,12));
         foreach (var artikel in Lager1.ArtikelListe)
         {
-            Console.WriteLine($"Name:{Artikel.Name} Preis:{artikel1.Preis}€ Bestand:{artikel1.Bestand}");
+            Console.WriteLine($"Name:{artikel.Name} Preis:{artikel.Preis}€ Bestand:{artikel.Bestand}");
         }
         
         Lager1.Verkaufen("Wasser", 5);
         
         foreach (var artikel in Lager1.ArtikelListe)
         {
-            Console.WriteLine($"Name:{artikel1.Name} Preis:{artikel1.Preis}€ Bestand:{artikel1.Bestand}");
+            Console.WriteLine($"Name:{artikel.Name} Preis:{artikel.Preis}€ Bestand:{artikel.Bestand}");
         }
         Console.WriteLine($"{Lager1.GesamtWert}€");
     }

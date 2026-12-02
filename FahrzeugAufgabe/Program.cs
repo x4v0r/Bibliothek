@@ -12,17 +12,17 @@ fahrzeuge.Add(fahrrad);
 fahrzeuge.Add(cabrio);
 fahrzeuge.Add(auto);
 
-fahrrad.FahrradUmlackieren("Blau");
-fahrrad.Hupen();
-auto.Hupen();
-cabrio.Hupen();
-
-cabrio.VerdeckOeffnen();
 fahrrad.Fahre(100);
 
 
 foreach (var fahrzeug in fahrzeuge)
 {
-    
+    //Typ prüfen
+    if (fahrzeug is Cabrio cab)
+    {
+        cab.VerdeckOeffnen();
+    }
     Console.WriteLine(fahrzeug);
+    fahrzeug.Hupen();
+    Console.WriteLine();
 }
