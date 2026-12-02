@@ -2,7 +2,7 @@ namespace LohnlisteAufgabe;
 
 public class Praktikant : Mitarbeiter
 {
-    public decimal Gehalt = 600m;
+    public decimal Pauschale = 600m;
     public override string Art
     {
         get
@@ -13,15 +13,11 @@ public class Praktikant : Mitarbeiter
     }
     public override decimal Monatslohn()
     {
-        return Gehalt;
+        return Pauschale;
     }
     
     //Konstruktor
     public Praktikant(string name) : base(name)
     {
-        if (Gehalt !=600)
-        {
-            throw new ArgumentException("Gehalt muss 600 sein!");
-        }
     }
 }
