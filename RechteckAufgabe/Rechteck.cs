@@ -2,8 +2,7 @@ class Rechteck
 {
     private double _breite;
     private double _hoehe;
-        
-        
+    
     //Properties
     public double Breite
     {
@@ -78,8 +77,7 @@ class Rechteck
             return $"{form}: {_breite} x {_hoehe}: Fläche {Flaeche}, Umfang {Umfang}";
         }
     }
-        
-        
+    
     //Konstruktor
     public Rechteck(double EingabeBreite, double EingabeHoehe)
     {
