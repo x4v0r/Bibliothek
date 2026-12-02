@@ -14,14 +14,9 @@ public class Cabrio : Auto
         VerdeckOffen = false;
     }
     
-    public override void Hupen()
-    {
-        base.Hupen();
-    }
-    
     public override string ToString()
     {
-        return $"Ich bin ein Auto der Marke {Marke} mit {AnzahlTueren} Türen und bin {Kilomenter} gefahren. Verdeck offen? {VerdeckOffen}";
+        return $"Ich bin ein Auto der Marke {Marke} mit {AnzahlTueren} Türen und bin {Kilomenter} gefahren und habe die Farbe {Farbe}. Verdeck offen? {VerdeckOffen}";
     }
     
     //Konstruktor

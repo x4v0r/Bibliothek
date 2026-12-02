@@ -3,14 +3,16 @@
 List<Fahrzeug> fahrzeuge = new List<Fahrzeug>();
 
 
-Fahrzeug auto = new Auto("BMW" , 5);
+Auto auto = new Auto("BMW" , 5);
 Fahrrad fahrrad = new Fahrrad("Pegasus",26);
 Cabrio cabrio = new Cabrio("Porsche", 2);
+
 
 fahrzeuge.Add(fahrrad);
 fahrzeuge.Add(cabrio);
 fahrzeuge.Add(auto);
 
+fahrrad.FahrradUmlackieren("Blau");
 fahrrad.Hupen();
 auto.Hupen();
 cabrio.Hupen();

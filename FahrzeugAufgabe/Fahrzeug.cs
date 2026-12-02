@@ -1,24 +1,19 @@
-using System.Globalization;
-
 namespace FahrzeugAufgabe;
 
-public class Fahrzeug
+public abstract class Fahrzeug
 {
     public string Marke { get; }
     
     public int Kilomenter { get; protected set; } = 0;
     
-    public string Farbe { get; set; } = "Silber";
+    public virtual string Farbe { get; set; } = "Silber";
     
     public void Fahre(int km)
     {
         Kilomenter += km;
     }
 
-    public virtual void Hupen()
-    {
-        Console.WriteLine("Möp!");
-    }
+    public abstract void Hupen();
     
     public override string ToString()
     {

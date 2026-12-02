@@ -6,12 +6,17 @@ public class Auto : Fahrzeug
     
     public override void Hupen()
     {
-        base.Hupen();
+        Console.WriteLine("Möp!");
+    }
+
+    public override string Farbe
+    {
+        get => "grün";
     }
 
     public override string ToString()
     {
-        return $"Ich bin ein Auto der Marke {Marke} mit {AnzahlTueren} Türen und bin {Kilomenter} gefahren";
+        return $"Ich bin ein Auto der Marke {Marke} mit {AnzahlTueren} Türen und bin {Kilomenter} gefahren und habe die Farbe {Farbe}";
     }
     
     //Konstruktor
